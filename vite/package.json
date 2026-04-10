@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "description": "Módulo 3 - Bundling - Vite",
+  "author": "Sergio Suárez Gil",
+  "license": "MIT",
+  "keywords": [
+    "sass",
+    "react",
+    "vite",
+    "webpack"
+  ],
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "type-check": "tsc --noEmit",
+    "build": "npm run type-check && vite build",
+    "build:analyze": "npm run build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "rollup-plugin-visualizer": "^6.0.3",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.4",
+    "vite-plugin-compression": "^0.5.1"
+  }
+}
